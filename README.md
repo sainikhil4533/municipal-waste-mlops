@@ -70,7 +70,7 @@ CSV requires the eight original feature columns; `record_id` is optional. The fr
 pytest -q
 ```
 
-GitHub Actions installs dependencies, regenerates and validates raw dataset schemas, then runs data, feature, model-loading and API validation tests. A local green test run is not evidence of a remote Actions run; remote status is visible only after repository push.
+GitHub Actions installs dependencies, regenerates and validates raw dataset schemas, trains and registers the model, then runs data, feature, model-loading and API validation tests. The pushed commit `ec07c0e` completed its CI run successfully; the captured evidence is in `reports/ci_evidence.json`.
 
 ## Project map
 

@@ -1,0 +1,16 @@
+{
+  "workflow_name": "CI",
+  "run_id": 47790591985,
+  "event": "push",
+  "head_sha": "ec07c0ea2eda1683897c7bf36ba14dadf079c980",
+  "status": "completed",
+  "conclusion": "success",
+  "steps_verified": [
+    "dependency installation",
+    "synthetic dataset generation",
+    "raw schema validation",
+    "model training and MLflow registration",
+    "pytest"
+  ],
+  "run_url": "https://github.com/sainikhil4533/municipal-waste-mlops/actions/runs/47790591985"
+}
