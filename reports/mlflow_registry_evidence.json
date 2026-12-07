@@ -1,0 +1,11 @@
+{
+  "model_name": "municipal-waste-volume",
+  "registered_version": "3",
+  "load_uri": "models:/municipal-waste-volume/3",
+  "registered_status": "READY",
+  "sample_rows": 8,
+  "max_prediction_absolute_difference": 0.0,
+  "artifact_equivalent": true,
+  "tracking_uri": "sqlite:///mlflow.db",
+  "verification": "MLflow registry load compared to frozen pipeline"
+}

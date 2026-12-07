@@ -1,0 +1,93 @@
+[
+  {
+    "request": {
+      "method": "GET",
+      "path": "/health"
+    },
+    "status_code": 200,
+    "response": {
+      "status": "ok",
+      "model_loaded": true,
+      "model_version": "3"
+    }
+  },
+  {
+    "request": {
+      "method": "POST",
+      "path": "/predict",
+      "json": {
+        "households_served": 1200,
+        "commercial_units": 80,
+        "days_since_collection": 2,
+        "previous_fill_level": 55,
+        "footfall_index": 68,
+        "recycling_participation": 35,
+        "rainfall": 6.5,
+        "public_event": 0
+      }
+    },
+    "status_code": 200,
+    "response": {
+      "prediction": 25.29185420463861,
+      "unit": "cubic metres (m\u00b3)",
+      "model_version": "3",
+      "status": "success"
+    }
+  },
+  {
+    "request": {
+      "method": "POST",
+      "path": "/predict",
+      "json": {
+        "households_served": 2200,
+        "commercial_units": 210,
+        "days_since_collection": 4,
+        "previous_fill_level": 72,
+        "footfall_index": 93,
+        "recycling_participation": 22,
+        "rainfall": 18,
+        "public_event": 1
+      }
+    },
+    "status_code": 200,
+    "response": {
+      "prediction": 64.38223221386613,
+      "unit": "cubic metres (m\u00b3)",
+      "model_version": "3",
+      "status": "success"
+    }
+  },
+  {
+    "request": {
+      "method": "POST",
+      "path": "/predict",
+      "json": {
+        "households_served": -1,
+        "commercial_units": 80,
+        "days_since_collection": 2,
+        "previous_fill_level": 55,
+        "footfall_index": 68,
+        "recycling_participation": 35,
+        "rainfall": 6.5,
+        "public_event": 0
+      }
+    },
+    "status_code": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "greater_than_equal",
+          "loc": [
+            "body",
+            "households_served"
+          ],
+          "msg": "Input should be greater than or equal to 100",
+          "input": -1,
+          "ctx": {
+            "ge": 100
+          }
+        }
+      ]
+    }
+  }
+]

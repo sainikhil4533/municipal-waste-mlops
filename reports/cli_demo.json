@@ -1,0 +1,19 @@
+{
+  "input": "reports\\unseen_input.csv",
+  "rows": 6,
+  "numeric_finite": true,
+  "sample": [
+    {
+      "record_id": "V1-0001",
+      "prediction": 26.491393592281305
+    },
+    {
+      "record_id": "V1-0002",
+      "prediction": 29.574988182725242
+    },
+    {
+      "record_id": "V1-0003",
+      "prediction": 28.09575192172522
+    }
+  ]
+}
